@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Тест</title>
+  <link rel="stylesheet" href="style.css">
+  
+  <!-- Библиотека jspdf -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+</head>
+<body>
+
+  <nav>
+    <a href="index.html">Главная</a>
+    <a href="module1.html">Основы</a>
+    <a href="module2.html">Методы</a>
+    <a href="module3.html">Современность</a>
+    <a href="test.html">Тест</a>
+  </nav>
+
+  <div class="container">
+    <h1>Финальный тест</h1>
+
+
+    <!-- Поле для ввода имени -->
+    <input type="text" id="username" placeholder="Введите ваше имя">
+
+    <!-- Кнопка для старта теста -->
+    <button id="startTestBtn">Начать тест</button>
+
+    <!-- Контейнер для вопросов (скрыт изначально) -->
+    <div id="quiz" style="display: none;"></div>
+
+    <!-- Прогресс-бар (скрыт изначально) -->
+    <div id="progress-bar-container" style="display: none;">
+      <div id="progress-bar"></div>
+    </div>
+
+    <!-- Кнопка завершения (появляется после вопросов) -->
+    <button id="submitBtn" style="display: none;" onclick="submitTest()">Завершить тест</button>
+
+
+    <p id="result"></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

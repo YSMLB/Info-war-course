@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>Сертификат</title>
+<link rel="stylesheet" href="style.css">
+<script>
+window.onload=function(){
+document.getElementById("name").innerText=localStorage.getItem("certName");
+document.getElementById("score").innerText=localStorage.getItem("certScore");
+}
+</script>
+</head>
+<body>
+
+<div class="container certificate">
+<h1>СЕРТИФИКАТ</h1>
+<p>Подтверждается, что</p>
+<h2 id="name"></h2>
+<p>успешно прошёл курс</p>
+<h2>«Мировые информационные войны»</h2>
+<p>Результат: <span id="score"></span>/10</p>
+<br>
+<button onclick="window.print()">Скачать / Печать</button>
+</div>
+
+</body>
+</html>
